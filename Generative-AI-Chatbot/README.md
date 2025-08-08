@@ -45,7 +45,11 @@ rag-chatbot-api/
    pip install -r requirements.txt
    ```
 2. Set your environment variables in `.env`.
-3. Run the API:
+   '''
+   Put the openai api key in '.env'
+   
+   '''
+4. Run the API:
    ```
    uvicorn app.main:app --reload
    streamlit run app/streamlit_app.py
@@ -57,5 +61,6 @@ rag-chatbot-api/
    - If an image is uploaded, text is extracted using OCR (pytesseract).
    - For other file types, text is parsed using the appropriate parser.
 - `POST /query/` — Ask a question
+
 
 
